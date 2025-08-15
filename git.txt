@@ -1,0 +1,7 @@
+PASO 1:
+
+git init
+
+PASO 2:
+
+Crear un archivo y escribe "como usar el camando git add"
