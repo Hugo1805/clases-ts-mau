@@ -4,4 +4,12 @@ git init
 
 PASO 2:
 
-Crear un archivo y escribe "como usar el camando git add"
+Crear un archivo y escribe algo en un archivo
+
+PASO 3:
+
+el git add se puede usar de diferentes formas
+
+1 - desde vsCode
+2 - desde la terminal con el comando "git add ." el cual agrege todos los archivos cambiados
+3 - usando git add <nombre del archivo> agrega un solo archivo de manera individual.
